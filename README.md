@@ -498,6 +498,7 @@ _Audio editors, sounds collections and more._
 - :tada: [musagi](https://www.drpetter.se/project_musagi.html) - open source, fairly large and sophisticated music editor and synthesizer
 - :money_with_wings: [Remove Audio Noise Remover](https://remove-audio.com/tools/remove-background-noise) - Clean hiss, hum, wind and crowd noise out of voice lines, dialogue and trailer voice-overs with AI, free in the browser (optional paid Cloud mode for long files).
 - :moneybag: [Resemble](https://www.resemble.ai/) - Resemble's voice cloning engine within Unity
+- :free: [Robot Voice Maker](https://robotvoicemaker.com/) - Free browser-based robotic NPC voice generator, 1982 SAM retro formant synthesizer, 16-band vocoder, and 8-bit bitcrusher for indie game dialogue and sci-fi SFX, with lossless WAV/MP3 export and royalty-free commercial use (no signup required).
 - :free: [Soundation](https://soundation.com/) - Online Professional music studio.
 - :free: [SunVox](https://www.warmplace.ru/soft/sunvox/) - a small, fast and powerful modular synthesizer with pattern-based sequencer (tracker).
 - :free: [Voidless 8-Bit Sound Generator](https://voidless.dev/tools/retro-sound-effect-generator) - sfxr-style retro sound effect generator that runs in the browser. No account needed.
