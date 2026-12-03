@@ -348,6 +348,7 @@ _Set of game frameworks, engines and platforms_
 - :tada: [Kivy](https://kivy.org) - Cross platform Python framework for creating apps and games for Linux, Windows, OS X, Android and iOS
 - :tada: [KogGE](https://korge.org) - Modern Multiplatform Game Engine for Kotlin. Write games for the JVM, JavaScript, Android and iOS in no time using Kotlin.
 - :money_with_wings: [Leadwerks](https://www.leadwerks.com/) - Easy-to-learn game engine for 3D and VR.
+- :free: [LGUI](https://github.com/LumioGames/LGUI) - Source-available (PolyForm Shield 1.0.0, free for commercial games) cross-engine game UI framework for AI coding agents: author FairyGUI screens and TypeScript MVC in the browser with headless tests and screenshot verification, then export to Unity.
 - :tada: [LibGDX](https://libgdx.com/) - Powerful (totally free) library for Java, code once and run the game on desktop, Android, Web, and iOS.
 - :tada: [LimeJS](https://www.limejs.com/) - HTML5 game framework for building fast, native-experience games for all modern touchscreens and
 - :tada: [LITIengine](https://litiengine.com/) - 2D Java Game Engine. It provides all the infrastructure to create tile based 2D games with plain java
