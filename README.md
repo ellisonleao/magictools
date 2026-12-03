@@ -235,6 +235,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 #### Modeling
 
 - :moneybag: [3ds Max](https://www.autodesk.com/products/3ds-max/overview)
+- :money_with_wings: [Almighty](https://almighty.you/) - Browser AI 3D game asset generator (textured GLB, Draco Compact GLB, Mixamo-ready FBX with embedded textures, and STL) plus free local 3D file tools (GLB/FBX/OBJ/STL/USDZ/VRM converter, Draco compressor, and Mixamo animation merger).
 - :tada: [Blender](https://www.blender.org/) - The free software and open-source 3D grate of the world
 - :money_with_wings: [Daz 3D](https://www.daz3d.com/) - A 3D software allows you to easily create custom scenes and characters in seconds.
 - :tada: [Inca](https://incacad.com) - Free, open-source 3D modeling, animation and rendering app that works like Maya 2020, with OBJ, FBX, glTF and STL import.
