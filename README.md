@@ -663,6 +663,7 @@ _We still need to make some money, right?_
 - :tada: [Bounty Board Arcade SDK](https://www.bountyboard.gg/arcade/sdk) - Rewarded ads, leaderboards and cloud saves for HTML5 games published on the Bounty Board Arcade.
 - :free: [ChartBoost](https://www.chartboost.com/) - Monetization, analytics platform.
 - :free: [GameDevTool](https://gamedevtool.com/roblox) - Free Roblox monetization calculators for the 30% Marketplace Fee, DevEx cash-out value, UGC creator share and game pass pricing.
+- :free: [Moonetix](https://moonetix.com/industries/games) - Offerwall for mobile, Unity, Godot and web games where players earn in-game currency by completing offers and the developer is paid per completed offer, with open-source Unity, Android, iOS and Godot integrations.
 - :free: [Unity Ads](https://unity.com/products/unity-ads) - Unity3D Official Ads SDK.
 - :free: [Vungle](https://vungle.com/) - Video Ads service.
 
