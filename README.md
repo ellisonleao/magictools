@@ -103,6 +103,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [SpriteForge Image to Pixel Art](https://www.spriteforge.tech/image-to-pixel-art) - Free browser image-to-pixel-art converter: 16-128 px wide, 4-32 colours or palettes like PICO-8, dithering and outline; PNG download, nothing uploaded.
 - :free: [SpriteLib](https://www.widgetworx.com/spritelib/) - a collection of static and animated graphic objects (also commonly known as sprites).
 - :free: [StickyPNG](https://www.stickpng.com/) - Free transparent PNG images.
+- :money_with_wings: [TerraKit](https://khanglvm.github.io/terrakit/) - 12 hydraulically eroded 16-bit terrain biomes (2017x2017 and 4033x4033 PNG and .r16 heightmaps, RGBA splatmaps, tangent normal maps, and elevation JSON) for Unreal Engine 5, Unity, Godot 4, and Blender, with a browser WebGL2 terrain explorer and 3 free MIT-licensed starter biomes.
 - :free: [TextureHaven](https://texturehaven.com/) - Free textures with additional maps like displacement and bump maps. Also HDRIs.
 - :free: [TextureKing](https://www.textureking.com/) - Free material stock textures
 - :money_with_wings: [Vecteezy](https://www.vecteezy.com/) - Free Vector Art.
