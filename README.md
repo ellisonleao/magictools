@@ -103,6 +103,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [SpriteForge Image to Pixel Art](https://www.spriteforge.tech/image-to-pixel-art) - Free browser image-to-pixel-art converter: 16-128 px wide, 4-32 colours or palettes like PICO-8, dithering and outline; PNG download, nothing uploaded.
 - :free: [SpriteLib](https://www.widgetworx.com/spritelib/) - a collection of static and animated graphic objects (also commonly known as sprites).
 - :free: [StickyPNG](https://www.stickpng.com/) - Free transparent PNG images.
+- :money_with_wings: [TerraKit](https://khanglvm.github.io/terrakit/) - 12 hydraulically eroded 16-bit terrain biomes (2017x2017 and 4033x4033 PNG and .r16 heightmaps, RGBA splatmaps, tangent normal maps, and elevation JSON) for Unreal Engine 5, Unity, Godot 4, and Blender, with a browser WebGL2 terrain explorer and 3 free MIT-licensed starter biomes.
 - :free: [TextureHaven](https://texturehaven.com/) - Free textures with additional maps like displacement and bump maps. Also HDRIs.
 - :free: [TextureKing](https://www.textureking.com/) - Free material stock textures
 - :money_with_wings: [Vecteezy](https://www.vecteezy.com/) - Free Vector Art.
@@ -117,6 +118,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :money_with_wings: [FrameSprite](https://www.framesprite.com/) - AI-powered 2D sprite animation and transparent sprite sheet generator for Unity, Godot, and Cocos.
 - :free: [GIF to Sprite Sheet](https://giftospritesheet.com/) - Browser tool that turns a GIF, animated WebP or video into a PNG sprite sheet, with JSON atlas, Godot .tres and Sparrow XML export. Also cuts sheets into frames and plays a sheet back as a GIF. Files stay on your device.
 - :moneybag: [Gridwright](https://gridwright.dev/) - 148 pixel-art asset packs drawn on one grid, plus 41 browser tools for tilesets, autotiles, maps, sprite sheets, palettes, bitmap fonts, effects and sound, with Godot-ready exports.
+- :free: [Image Splitter: Sprite Sheet Splitter](https://www.image-splitter.com/sprite-sheet-splitter/) - Browser tool that cuts a regular sprite sheet into numbered transparent PNG frames by tile width and height, with offset and spacing controls, a live frame preview and ZIP download. Files stay on your device.
 - :tada: [Libgdx Texture Packer](https://github.com/libgdx/libgdx/wiki/Texture-packer) - Texture Packer built into Libgdx
 - :tada: [Loopixel Sprite Importer & Halo Cleaner](https://loopixel.itch.io/loopixel-sprite-importers) - Free, open-source (MIT) sprite sheet and JSON atlas importers for Godot 4, Aseprite, Unity, and RPG Maker MV/MZ with `Nearest` filter enforcement and transparent alpha/chroma halo cleanup.
 - :tada: [Ludo Toolbox](https://ludo.ai/developers/toolbox) - Free, open-source (MIT) command-line tools that run offline: slice and join spritesheets, find a sprite's feet pivot and box/capsule colliders, check loops, recolor to Lospec palettes, cut tilesets, and export to Godot, Unity, Phaser and TexturePacker. Plain JSON output for scripts and coding agents.
@@ -249,6 +251,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [MakeHuman](http://www.makehumancommunity.org/)
 - :moneybag: [Maya](https://www.autodesk.com/products/maya/overview)
 - :free: [Mint Polycount Checker](https://mint.gg/polycount-checker) - Check a GLB/glTF model's triangles, vertices, draw calls and texture memory against game budgets (including Roblox's per-mesh limit) in the browser; free, no signup, nothing uploaded.
+- :money_with_wings: [Modelfy 3D](https://modelfy.art/) - Browser-based AI Image-to-3D and Text-to-3D generator that exports textured GLB/OBJ/USDZ game assets and print-ready STL files.
 - :moneybag: [modo](https://www.foundry.com/products/modo)
 - :free: [sculptris](https://sculptris.br.uptodown.com/windows) - A version by Pixologic and the original [1.01](https://www.moddb.com/downloads/sculptris)
 - :money_with_wings: [Spline](https://spline.design/) - A 3d collaborative real-time
