@@ -250,6 +250,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :tada: [Inca](https://incacad.com) - Free, open-source 3D modeling, animation and rendering app that works like Maya 2020, with OBJ, FBX, glTF and STL import.
 - :free: [MakeHuman](http://www.makehumancommunity.org/)
 - :moneybag: [Maya](https://www.autodesk.com/products/maya/overview)
+- :free: [Mint Collision Mesh Generator](https://mint.gg/collision-mesh-generator) - Make game collision from a GLB, OBJ, FBX or STL in the browser: convex hulls, boxes, spheres or capsules, with Unreal (UCX_) or Godot names or a JSON; free, no signup, nothing uploaded.
 - :free: [Mint Polycount Checker](https://mint.gg/polycount-checker) - Check a GLB/glTF model's triangles, vertices, draw calls and texture memory against game budgets (including Roblox's per-mesh limit) in the browser; free, no signup, nothing uploaded.
 - :money_with_wings: [Modelfy 3D](https://modelfy.art/) - Browser-based AI Image-to-3D and Text-to-3D generator that exports textured GLB/OBJ/USDZ game assets and print-ready STL files.
 - :moneybag: [modo](https://www.foundry.com/products/modo)
