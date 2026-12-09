@@ -92,6 +92,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) - Browser image-to-Minecraft block blueprints with material lists, PNG plans and Java structure NBT export; no account required.
 - :free: [OpenGameArt](https://opengameart.org/) - a media repository intended for use with free software game projects.
 - :moneybag: [Oryx Design Lab](https://oryxdesignlab.com/) - Cheap high quality royalty free sprites
+- :free: [Paper Generals Pieces](https://papergenerals.com/pieces) - 56 hand-drawn vector SVG Chess and Xiangqi (Chinese Chess) pieces under CC BY 4.0, free for commercial and non-commercial games with attribution. Art was created with AI assistance and vectorized/cleaned up for web and game use.
 - :free: [pixelfx.io](https://pixelfx.io/) - Free animated pixel art effects for games, with browser previews, recoloring, and transparent PNG sprite sheet and animation JSON downloads; MIT-licensed library assets.
 - :free: [Pixelicious](https://www.pixelicious.xyz/) - Image-to-Pixel Art converter.
 - :money_with_wings: [PlainTextures](https://www.plaintextures.com/) - Free high resolution textures, brushes and photos
