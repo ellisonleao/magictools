@@ -694,6 +694,7 @@ _Online courses, tutorials, screencasts_
 - :free: [Simple HTML5 Canvas Game](https://www.lostdecadegames.com/how-to-make-a-simple-html5-canvas-game/)
 - :free: [TheChernoProject](https://www.youtube.com/user/TheChernoProject)
 - :free: [Udacity: HTML5 Game Development](https://www.udacity.com/course/html5-game-development--cs255)
+- :free: [Vehicle Fundamentals](https://vehicle-fundamentals.prototypeeverything.com/) - Free documentation on raycast car physics for games: suspension, tires, steering, drivetrain and driving assists, with interactive demos and TypeScript code that ports to any engine.
 
 ### Computer Graphics
 
