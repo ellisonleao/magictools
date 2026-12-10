@@ -563,6 +563,7 @@ _Blogs, portals, magazines and more_
 - [Real-Time Rendering](https://www.realtimerendering.com/)
 - [TIGSource](https://www.tigsource.com/)
 - [Tripo 3D Games](https://www.tripo3d.ai/3d-games) - Free 3D browser games, 113 in 14 genres, made with AI game makers and coding agents; some game pages list the AI-generated 3D models they use. No download or sign-up.
+- [WEBQ3 Gaming](https://webq3.games/for-creators) - Publish HTML5/WebAssembly browser games for free, with a game page, creator profile and playtest rounds.
 - [WTF Games](https://wtfgames.io/) - Free HTML5 games playable directly in the browser without downloads or registration.
 
 ### Books
