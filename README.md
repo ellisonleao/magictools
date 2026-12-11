@@ -630,6 +630,7 @@ _Blogs, portals, magazines and more_
 - :money_with_wings: [Codecks](https://www.codecks.io) - Project Management Tool inspired by Collectible Card Games
 - :money_with_wings: [Dioba](https://dioba.app/) - Revenue-share calculator for indie game teams: splits monthly revenue with recoupment, caps and flat fees, and makes a statement for each person. Free in the browser, no account.
 - :free: [Fright Queue Dev Planner](https://frightqueue.thejurn.com/dev-planner/) - Steam sale and festival calendar for indie devs, with 30-day discount cooldown windows to plan launches and discounts
+- :money_with_wings: [GamesBerry](https://gamesberry.app/?utm_source=magictools) - Steam sales and revenue estimates from public data, follower and wishlist benchmarks, launch-week planner and Next Fest numbers. Free game pages, history and alerts; Pro adds player and review history, CSV exports and price-drop alerts on every game.
 - :money_with_wings: [Gamifying](https://gamifying.dev/) - Browser workspace for game design: characters, quests, items and lore as linked entries, with Kanban board, timeline and JSON export.
 - :money_with_wings: [HacknPlan](https://hacknplan.com/) - Project management for game developers
 - :money_with_wings: [IMS Creators](https://ims.cr5.space/) - Game Design driven Project Management Tool
