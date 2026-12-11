@@ -201,6 +201,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 
 #### Vector/Image Editor
 
+- :free: [500Toolbox Remove Background](https://www.500toolbox.com/tools/image/remove-background) - Remove image backgrounds in the browser to prepare transparent sprites and game art assets.
 - :moneybag: [Affinity Designer](https://affinity.serif.com/de/designer) - Vector graphics editor with a bunch of features which also supports Adobe file formats
 - :moneybag: [Affinity Photo](https://affinity.serif.com/de/photo) - Photo and raster graphics editor which works together with Adobe file formats and Affinity Designer
 - :money_with_wings: [Aseprite](https://www.aseprite.org/) - animated sprite editor & pixel art tool.
