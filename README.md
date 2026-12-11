@@ -210,6 +210,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :tada: [Krita](https://krita.org/) - Krita is a professional FREE and open source painting program. It is made by artists that want to see affordable art tools for everyone.
 - :tada: [LibreSprite](https://libresprite.github.io/) - LibreSprite is an open source fork of Aseprite.
 - :moneybag: [Lightcube](https://www.lightcube.art/) - Pixel Art Editor for Windows, supposed PSD files in addition to JPEG, PNG, BMP, GIF.
+- :free: [MotifSmith Pixel Art Dithering Tool](https://motifsmith.com/pixel-art-dithering-tool) - Browser-based pixel-art dithering tool supporting Bayer 2x2/4x4/8x8, checkerboard, Atkinson, Floyd-Steinberg, and Sierra Lite algorithms with Game Boy, 1-bit, adaptive, and custom palettes; transparent PNG export, files stay on your device except optional phone scans (which pass briefly through a server and delete within 15 minutes), no account required.
 - :free: [Multipaint](https://multipaint.kameli.net) - A cross-platform (Win, Linux, Mac) image editor/painter which covers the color limitations of 8-bit machines (like C64, ZX Spectrum etc.)
 - :free: [MyOnlineImages Pixel & Sprite Studio](https://myonlineimages.top/category/pixel/) - Browser-local collection of 23+ open-source pixel art, sprite sheet, and tileset extrusion editors for 2D game development; free, no signup, nothing uploaded.
 - :free: [NormalPainter](https://winteralexander.itch.io/normalpainter) - An editor for hand painting stylized normal maps with graphical tablet and joystick support
