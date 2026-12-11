@@ -92,6 +92,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) - Browser image-to-Minecraft block blueprints with material lists, PNG plans and Java structure NBT export; no account required.
 - :free: [OpenGameArt](https://opengameart.org/) - a media repository intended for use with free software game projects.
 - :moneybag: [Oryx Design Lab](https://oryxdesignlab.com/) - Cheap high quality royalty free sprites
+- :money_with_wings: [Pixel Borough](https://pixel-borough.itch.io/) - Connected 16x16 cozy coastal RPG pixel-art ecosystem (town exteriors, interiors, shopkeeping, animated 16x24 villagers, farming, 9-slice UI, 64 item icons, plus Godot 4, Unity 6, and Tiled exports) with a free Corner Lot Starter pack and live browser demo. Built with deterministic procedural pixel-art pipelines and AI-assisted tooling.
 - :free: [pixelfx.io](https://pixelfx.io/) - Free animated pixel art effects for games, with browser previews, recoloring, and transparent PNG sprite sheet and animation JSON downloads; MIT-licensed library assets.
 - :free: [Pixelicious](https://www.pixelicious.xyz/) - Image-to-Pixel Art converter.
 - :money_with_wings: [PlainTextures](https://www.plaintextures.com/) - Free high resolution textures, brushes and photos
@@ -701,6 +702,7 @@ _Online courses, tutorials, screencasts_
 - :free: [Simple HTML5 Canvas Game](https://www.lostdecadegames.com/how-to-make-a-simple-html5-canvas-game/)
 - :free: [TheChernoProject](https://www.youtube.com/user/TheChernoProject)
 - :free: [Udacity: HTML5 Game Development](https://www.udacity.com/course/html5-game-development--cs255)
+- :free: [Vehicle Fundamentals](https://vehicle-fundamentals.prototypeeverything.com/) - Free documentation on raycast car physics for games: suspension, tires, steering, drivetrain and driving assists, with interactive demos and TypeScript code that ports to any engine.
 
 ### Computer Graphics
 
