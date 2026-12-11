@@ -118,6 +118,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :money_with_wings: [FrameSprite](https://www.framesprite.com/) - AI-powered 2D sprite animation and transparent sprite sheet generator for Unity, Godot, and Cocos.
 - :free: [GIF to Sprite Sheet](https://giftospritesheet.com/) - Browser tool that turns a GIF, animated WebP or video into a PNG sprite sheet, with JSON atlas, Godot .tres and Sparrow XML export. Also cuts sheets into frames and plays a sheet back as a GIF. Files stay on your device.
 - :moneybag: [Gridwright](https://gridwright.dev/) - 148 pixel-art asset packs drawn on one grid, plus 41 browser tools for tilesets, autotiles, maps, sprite sheets, palettes, bitmap fonts, effects and sound, with Godot-ready exports.
+- :free: [IconSlice Sprite Sheet Splitter](https://iconslice.com/sprite-sheet-splitter/) - Browser tool that cuts sprite sheets into frames by grid, tile size or auto-detected sprites, previews the animation, and exports PNG frames as ZIP, a GIF, or a repacked sheet with JSON atlas or Sparrow XML. Also turns GIFs and videos into sprite sheets. Files stay on your device.
 - :free: [Image Splitter: Sprite Sheet Splitter](https://www.image-splitter.com/sprite-sheet-splitter/) - Browser tool that cuts a regular sprite sheet into numbered transparent PNG frames by tile width and height, with offset and spacing controls, a live frame preview and ZIP download. Files stay on your device.
 - :tada: [Libgdx Texture Packer](https://github.com/libgdx/libgdx/wiki/Texture-packer) - Texture Packer built into Libgdx
 - :tada: [Loopixel Sprite Importer & Halo Cleaner](https://loopixel.itch.io/loopixel-sprite-importers) - Free, open-source (MIT) sprite sheet and JSON atlas importers for Godot 4, Aseprite, Unity, and RPG Maker MV/MZ with `Nearest` filter enforcement and transparent alpha/chroma halo cleanup.
@@ -211,6 +212,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :tada: [Krita](https://krita.org/) - Krita is a professional FREE and open source painting program. It is made by artists that want to see affordable art tools for everyone.
 - :tada: [LibreSprite](https://libresprite.github.io/) - LibreSprite is an open source fork of Aseprite.
 - :moneybag: [Lightcube](https://www.lightcube.art/) - Pixel Art Editor for Windows, supposed PSD files in addition to JPEG, PNG, BMP, GIF.
+- :free: [MotifSmith Pixel Art Dithering Tool](https://motifsmith.com/pixel-art-dithering-tool) - Browser-based pixel-art dithering tool supporting Bayer 2x2/4x4/8x8, checkerboard, Atkinson, Floyd-Steinberg, and Sierra Lite algorithms with Game Boy, 1-bit, adaptive, and custom palettes; transparent PNG export, files stay on your device except optional phone scans (which pass briefly through a server and delete within 15 minutes), no account required.
 - :free: [Multipaint](https://multipaint.kameli.net) - A cross-platform (Win, Linux, Mac) image editor/painter which covers the color limitations of 8-bit machines (like C64, ZX Spectrum etc.)
 - :free: [MyOnlineImages Pixel & Sprite Studio](https://myonlineimages.top/category/pixel/) - Browser-local collection of 23+ open-source pixel art, sprite sheet, and tileset extrusion editors for 2D game development; free, no signup, nothing uploaded.
 - :free: [NormalPainter](https://winteralexander.itch.io/normalpainter) - An editor for hand painting stylized normal maps with graphical tablet and joystick support
@@ -251,6 +253,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :tada: [Inca](https://incacad.com) - Free, open-source 3D modeling, animation and rendering app that works like Maya 2020, with OBJ, FBX, glTF and STL import.
 - :free: [MakeHuman](http://www.makehumancommunity.org/)
 - :moneybag: [Maya](https://www.autodesk.com/products/maya/overview)
+- :free: [Mint Collision Mesh Generator](https://mint.gg/collision-mesh-generator) - Make game collision from a GLB, OBJ, FBX or STL in the browser: convex hulls, boxes, spheres or capsules, with Unreal (UCX_) or Godot names or a JSON; free, no signup, nothing uploaded.
 - :free: [Mint Polycount Checker](https://mint.gg/polycount-checker) - Check a GLB/glTF model's triangles, vertices, draw calls and texture memory against game budgets (including Roblox's per-mesh limit) in the browser; free, no signup, nothing uploaded.
 - :money_with_wings: [Modelfy 3D](https://modelfy.art/) - Browser-based AI Image-to-3D and Text-to-3D generator that exports textured GLB/OBJ/USDZ game assets and print-ready STL files.
 - :moneybag: [modo](https://www.foundry.com/products/modo)
@@ -456,6 +459,7 @@ _Set of game frameworks, engines and platforms_
 - :free: [IndieToolChest](https://indietoolchest.com) - Curated directory of AI tools for indie game dev, organized by task (art, 3D, audio, NPCs, code, QA, marketing).
 - :money_with_wings: [Ludo.ai](https://ludo.ai) - AI sprite generator for game-ready 2D assets, extending to icons, UI, textures, music, 3D and video, in 30+ art styles or matched to your own style references. Ships an MCP server, REST API and Unity plugin.
 - :free: [Markan](https://markan.games) - Steam market research for indie games: Google Sheets and Excel add-ins that pull Steam data and estimate sales, free pages for about 80,000 games and 420 tags, and a free MCP server so AI assistants can find similar games and estimate their sales. No account needed.
+- :money_with_wings: [Multiplayer Agent](https://multiplayeragent.com/?utm_source=magictools&utm_medium=directory) - Hosted multiplayer backend for browser games: one script tag and a key add rooms, shared state, saves, leaderboards and server-side rules, with no server to write. Its MCP server needs no account, so Claude Code, Codex or Cursor can make a game multiplayer and publish it at a share link. Free tier, paid plans.
 - :money_with_wings: [Nimble Fox](https://nimblefox.ai/docs/agents) - Game hosting for AI coding agents: an agent uploads a browser game's web build and gets a link that plays on phones and the web. Free up to limits the agent can read.
 - :money_with_wings: [PlayDrop](https://www.playdrop.ai/create) - Make a browser game by describing it, or publish one your AI app made, and share it with a link.
 - :free: [QuickMatch](https://quickmatch.si) - Free comparison of AI tools for making games and AI agent skills for game dev. Prices, free tiers and commercial-use terms come from each vendor's own page with the date checked, plus a matcher that suggests tools from a few questions.
@@ -564,6 +568,7 @@ _Blogs, portals, magazines and more_
 - [Real-Time Rendering](https://www.realtimerendering.com/)
 - [TIGSource](https://www.tigsource.com/)
 - [Tripo 3D Games](https://www.tripo3d.ai/3d-games) - Free 3D browser games, 113 in 14 genres, made with AI game makers and coding agents; some game pages list the AI-generated 3D models they use. No download or sign-up.
+- [WEBQ3 Gaming](https://webq3.games/for-creators) - Publish HTML5/WebAssembly browser games for free, with a game page, creator profile and playtest rounds.
 - [WTF Games](https://wtfgames.io/) - Free HTML5 games playable directly in the browser without downloads or registration.
 
 ### Books
@@ -624,6 +629,7 @@ _Blogs, portals, magazines and more_
 
 - :moneybag: [Casual](https://casual.pm/) - Visual Project Management
 - :money_with_wings: [Codecks](https://www.codecks.io) - Project Management Tool inspired by Collectible Card Games
+- :money_with_wings: [Dioba](https://dioba.app/) - Revenue-share calculator for indie game teams: splits monthly revenue with recoupment, caps and flat fees, and makes a statement for each person. Free in the browser, no account.
 - :free: [Fright Queue Dev Planner](https://frightqueue.thejurn.com/dev-planner/) - Steam sale and festival calendar for indie devs, with 30-day discount cooldown windows to plan launches and discounts
 - :money_with_wings: [Gamifying](https://gamifying.dev/) - Browser workspace for game design: characters, quests, items and lore as linked entries, with Kanban board, timeline and JSON export.
 - :money_with_wings: [HacknPlan](https://hacknplan.com/) - Project management for game developers
@@ -695,6 +701,7 @@ _Online courses, tutorials, screencasts_
 - :free: [Simple HTML5 Canvas Game](https://www.lostdecadegames.com/how-to-make-a-simple-html5-canvas-game/)
 - :free: [TheChernoProject](https://www.youtube.com/user/TheChernoProject)
 - :free: [Udacity: HTML5 Game Development](https://www.udacity.com/course/html5-game-development--cs255)
+- :free: [Vehicle Fundamentals](https://vehicle-fundamentals.prototypeeverything.com/) - Free documentation on raycast car physics for games: suspension, tires, steering, drivetrain and driving assists, with interactive demos and TypeScript code that ports to any engine.
 
 ### Computer Graphics
 
