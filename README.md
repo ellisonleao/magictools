@@ -269,6 +269,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [Canyon Terrain Editor](https://entardev.wordpress.com/other-projects/canyon-terrain-editor/) - Create quality, realistic terrain quickly and intuitively
 - :tada: [DEM Net Elevation API](https://elevationapi.com) - Live 3D textured terrain generation from real data - export height/normal maps, glTF, OBJ, STL
 - :tada: [Fracplanet](https://sourceforge.net/projects/fracplanet/) - Fractal planet and terrain generator
+- :moneybag: [LRD Living World Bundle](https://lost-rabbit-digital.itch.io/lrd-living-world-bundle) - Streamed open-world terrain and wildlife addon for Godot 4, with 11 biomes and 54 animal species. AI is used in the creation of certain scripts and systems.
 - :moneybag: [World Creator](https://www.world-creator.com/) - Procedural terrain and landscape generation on the GPU in real time, simulation of erosion and sediment, beautiful editor. much more
 - :moneybag: [World Machine](https://www.world-machine.com/) - Procedural terrain creation, simulations of nature, and interactive editing
 
@@ -395,6 +396,7 @@ _Set of game frameworks, engines and platforms_
 - :moneybag: [PICO-8](https://www.lexaloffle.com/pico-8.php) - A fantasy console for making, sharing and playing tiny games and other computer programs.
 - :tada: [Piston](https://www.piston.rs/) - a modular open source game engine written in Rust.
 - :tada: [Pixel Vision 8](https://github.com/PixelVision8/PixelVision8) - Pixel Vision 8's core philosophy is to teach retro game development with streamlined workflows. PV8 is also a platform that standardizes 8-bit fantasy console limitations built on top of the open-source C# game engine based on MonoGame.
+- :tada: [PixelRope](https://lost-rabbit-digital.itch.io/pixelrope) - Pixel-perfect 2D Verlet rope physics addon for Godot 4 (MPL-2.0 source on GitHub; packaged demo on itch.io). AI is used in the creation of certain scripts and systems.
 - :tada: [PixiJS](https://www.pixijs.com/) - is a newcomer HTML5 game renderer - first released in early 2013. A main appeal of the engine is its use of WebGL for faster performance. If WebGL isn't supported, the engine falls back to standard canvas.
 - :tada: [Planck.js](https://piqnt.com/planck.js/) - 2D JavaScript physics engine for cross-platform HTML5 game development.
 - :money_with_wings: [PlayCanvas](https://playcanvas.com/) - A WebGL Game Engine.
@@ -457,6 +459,7 @@ _Set of game frameworks, engines and platforms_
 - :tada: [Genex](https://github.com/genex-games/genex-desktop) - Open-source desktop app where AI agents set up Unreal Engine, Unity, Godot, Roblox or Three.js, build the game, play-test it and publish it to Mac, Windows, Linux and the web. Works with Claude Code, Codex, Antigravity (Gemini models), OpenCode or local models.
 - :money_with_wings: [Gridize](https://gridize.dev/?utm_source=magictools) - AI pixel art sprite and animation generator: make sprites from a prompt or upload your own, animate idle, attack, spell and turnaround clips of 9 to 49 frames on one consistent pixel grid, and export GIF, WebP, PNG frames or sprite sheets with timing JSON. Free credits on signup.
 - :free: [IndieToolChest](https://indietoolchest.com) - Curated directory of AI tools for indie game dev, organized by task (art, 3D, audio, NPCs, code, QA, marketing).
+- :moneybag: [LRD NPC Bundle](https://lost-rabbit-digital.itch.io/lrd-npc-bundle) - NPC traversal and action AI addon for Godot 4: navigation, 50+ actions and 21 demo scenes. AI is used in the creation of certain scripts and systems.
 - :money_with_wings: [Ludo.ai](https://ludo.ai) - AI sprite generator for game-ready 2D assets, extending to icons, UI, textures, music, 3D and video, in 30+ art styles or matched to your own style references. Ships an MCP server, REST API and Unity plugin.
 - :free: [Markan](https://markan.games) - Steam market research for indie games: Google Sheets and Excel add-ins that pull Steam data and estimate sales, free pages for about 80,000 games and 420 tags, and a free MCP server so AI assistants can find similar games and estimate their sales. No account needed.
 - :money_with_wings: [Multiplayer Agent](https://multiplayeragent.com/?utm_source=magictools&utm_medium=directory) - Hosted multiplayer backend for browser games: one script tag and a key add rooms, shared state, saves, leaderboards and server-side rules, with no server to write. Its MCP server needs no account, so Claude Code, Codex or Cursor can make a game multiplayer and publish it at a share link. Free tier, paid plans.
