@@ -73,6 +73,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [420 Pixel Art Icons for RPGs](https://7soul1.deviantart.com/art/420-Pixel-Art-Icons-for-RPG-129892453) - Set of 420 RPG icons, free for commercial use.
 - :money_with_wings: [AFTERGRID](https://pulsar-assets.itch.io/aftergrid) - Cyberpunk HUD controls and six animated instrument loops. Includes a free radar sprite sheet and a Godot 4 sample.
 - :free: [Blender 3D models](https://www.blender-models.com/) - 3D models, particle systems/effects
+- :free: [Broadside Free 3D Anime Characters](https://broadside2037.com/free-avatar-packs) - CC0 rigged anime characters for games in VRM, GLB and FBX, plus visual novel sprites as transparent PNGs.
 - :free: [CC0 Materials](https://cc0materials.com) - Free CC0 PBR textures for game environments, up to 4K with OpenGL and DirectX normal maps for Unity, Unreal and Godot.
 - :money_with_wings: [CGTextures](https://www.textures.com) - A large collection of textures.
 - :free: [Crisp Icons Free](https://anipixels.itch.io/crisp-icons-free) - 42 rounded game UI icons in white and dark, as 64 px PNG and SVG; royalty-free for commercial use, no credit required. Drawn procedurally by code written with an AI assistant, no image generators.
