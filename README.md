@@ -82,6 +82,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [Games-Icons Set](https://game-icons.net/) - free icons for your games.
 - :free: [Grab3D](https://grab3d.com) - 3,000+ free CC0 3D models for games with GLB, FBX, OBJ, BLEND and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters with walk and run cycles. No account required. Some of the high-detail models are generated with a 3D AI model and cleaned up in Blender.
 - :money_with_wings: [Gridwright](https://gridwright.store/) - Pixel-art game asset packs on one grid (tilesets, characters, UI, icons, effects, isometric, music and SFX) for any engine, many with Godot scenes and Tiled tilesets. Each pack has a free sample.
+- :money_with_wings: [Human Scan Repository](https://humanscanrepository.com/free-3d-human-models/) - Photogrammetry 3D scans of real people for game characters: high-poly OBJ, 16K texture and source photos per scan. Nine full scans are free.
 - :free: [Iconito Game Food Icons](https://iconi.to/game-food-icons) - Food icons for cooking, farming and cozy games, free under the MIT license as SVG, in Figma and on Iconify.
 - :free: [Iconmonstr](https://iconmonstr.com/) - Another free icons resource for your games.
 - :free: [JadeRealms](https://3dmodelhub.io/models/) - Free GLB/Blender game models with browser previews; AI-assisted JadeRealms assets use custom commercial-use terms restricting raw redistribution. Other collections keep their source licenses.
