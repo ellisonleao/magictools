@@ -527,6 +527,7 @@ _Audio editors, sounds collections and more._
 - :free: [Robot Voice Maker](https://robotvoicemaker.com/) - Free browser-based robotic NPC voice generator, 1982 SAM retro formant synthesizer, 16-band vocoder, and 8-bit bitcrusher for indie game dialogue and sci-fi SFX, with WAV (lossless) and MP3 export and royalty-free commercial use (no signup required).
 - :free: [Soundation](https://soundation.com/) - Online Professional music studio.
 - :free: [SunVox](https://www.warmplace.ru/soft/sunvox/) - a small, fast and powerful modular synthesizer with pattern-based sequencer (tracker).
+- :free: [Tweenslop Maker Studio](https://tweenslopmaker.com/studio) - Browser-based 16-step Web Audio drum machine, voice pitch remix tool, and lossless WAV loop exporter for prototyping indie game beats and retro SFX with no account required.
 - :free: [Voidless 8-Bit Sound Generator](https://voidless.dev/tools/retro-sound-effect-generator) - sfxr-style retro sound effect generator that runs in the browser. No account needed.
 
 ## Board Games
