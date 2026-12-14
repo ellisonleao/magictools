@@ -346,6 +346,7 @@ _Set of game frameworks, engines and platforms_
 - :tada: [Godot](https://www.godotengine.org/) - An advanced, feature-packed, multi-platform 2D and 3D open-source game engine.
 - :tada: [Gorgon](https://www.tape-worm.net/) - A 2D rendering API for .NET, written in C#.
 - :tada: [Grid](https://github.com/Planimeter/game-engine-2d) - A multiplayer-first game engine for Lua.
+- :money_with_wings: [Grid Room Generator for Godot 4](https://kelvarion.itch.io/godot-grid-room-generator) - Seeded rooms-and-corridors dungeon generator in pure GDScript, with a demo scene. The Lite is free under the MIT license; the full kit is paid. Written with AI tools.
 - :tada: [HaxeFlixel](https://haxeflixel.com/) - Create cross-platform games easier and free.
 - :tada: [Heaps](https://heaps.io/) - Cross platform graphics for high performance games.
 - :tada: [Horde3D](https://github.com/horde3d/Horde3D) - small open source 3D rendering engine.
