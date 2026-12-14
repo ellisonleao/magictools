@@ -269,6 +269,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [Canyon Terrain Editor](https://entardev.wordpress.com/other-projects/canyon-terrain-editor/) - Create quality, realistic terrain quickly and intuitively
 - :tada: [DEM Net Elevation API](https://elevationapi.com) - Live 3D textured terrain generation from real data - export height/normal maps, glTF, OBJ, STL
 - :tada: [Fracplanet](https://sourceforge.net/projects/fracplanet/) - Fractal planet and terrain generator
+- :money_with_wings: [Spirelight](https://www.spirelight.app/terrain-generator) - Browser terrain editor with a live path-traced preview; exports 16-bit heightmaps, meshes and engine packs for Unity, Unreal and Godot
 - :moneybag: [World Creator](https://www.world-creator.com/) - Procedural terrain and landscape generation on the GPU in real time, simulation of erosion and sediment, beautiful editor. much more
 - :moneybag: [World Machine](https://www.world-machine.com/) - Procedural terrain creation, simulations of nature, and interactive editing
 
