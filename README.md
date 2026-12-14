@@ -90,6 +90,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [Linguabase](https://www.linguabase.org/demos.html) - A CC0 dataset of how English words relate (associations, antonyms, categories, clues and more), with playable word-game demos and the steps that build each one.
 - :free: [Matcaps](https://github.com/nidorx/matcaps#matcaps) - A Huge library of matcap textures in PNG and ZMT, organized by color.
 - :free: [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) - Browser image-to-Minecraft block blueprints with material lists, PNG plans and Java structure NBT export; no account required.
+- :free: [OpenAssets](https://openassets.antgames.ai/) - 1,242 CC0 game assets in 40 packs (3D models, sprites, backgrounds, icons, textures, music and sound effects) with browser previews, searchable by genre and type, and an offline CLI that verifies each download by SHA-256.
 - :free: [OpenGameArt](https://opengameart.org/) - a media repository intended for use with free software game projects.
 - :moneybag: [Oryx Design Lab](https://oryxdesignlab.com/) - Cheap high quality royalty free sprites
 - :money_with_wings: [Pixel Borough](https://pixel-borough.itch.io/) - Connected 16x16 cozy coastal RPG pixel-art ecosystem (town exteriors, interiors, shopkeeping, animated 16x24 villagers, farming, 9-slice UI, 64 item icons, plus Godot 4, Unity 6, and Tiled exports) with a free Corner Lot Starter pack and live browser demo. Built with deterministic procedural pixel-art pipelines and AI-assisted tooling.
