@@ -44,6 +44,7 @@ To get your pull request accepted, your link must follow these rules:
 - [Code](#code)
   - [Engines and Frameworks](#engines-and-frameworks)
   - [AI](#ai)
+  - [Security](#security)
 - [Audio](#audio)
   - [Collections](#collections)
   - [Music and Audio Editors](#music-and-audio-editors)
@@ -475,6 +476,9 @@ _Set of game frameworks, engines and platforms_
 - :money_with_wings: [Voidless](https://voidless.dev) - AI game assets: pixel art sprites from 32 to 384 px, sprite animation, 8-direction sprites, tilesets, 3D models, sound and music. Includes an MCP server so Claude Code or Cursor can generate art straight into a project. 60 free credits on sign-up, no subscription.
 - :free: [WishlistForge Steam Description Scorer](https://wishlistforge.com/tools/steam-description) - free in-browser scorer for Steam short descriptions. It checks length, hook, genre clarity, player fantasy and call to action, and suggests a rewrite. No account needed.
 - :money_with_wings: [Ziva.sh](https://ziva.sh/) - AI agent plugin inside the Godot editor that edits scenes and scripts, reads editor errors, playtests your game and generates game sound effects from a prompt. On its Pro and Ultra plans, Devlog records your game runs while you build and turns them into 10-15 second vertical devlog videos with captions.
+
+### Security
+- :money_with_wings: [ChaosProtector for Godot](https://chaosprotector.com/godot) - Post-build hardening for Windows exports of Godot 3.5 to 4.6 games, with opt-in PCK asset encryption for Godot 4.2+ x86-64 exports with an embedded PCK. Free plan, paid Basic and Pro.
 
 ## Audio
 
