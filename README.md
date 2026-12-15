@@ -258,7 +258,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :money_with_wings: [Modelfy 3D](https://modelfy.art/) - Browser-based AI Image-to-3D and Text-to-3D generator that exports textured GLB/OBJ/USDZ game assets and print-ready STL files.
 - :free: [sculptris](https://sculptris.br.uptodown.com/windows) - A version by Pixologic and the original [1.01](https://www.moddb.com/downloads/sculptris)
 - :money_with_wings: [Spline](https://spline.design/) - A 3d collaborative real-time
-- :money_with_wings: [Stlify](https://stlify.ai/) - AI generator for game assets: turns a concept image or text prompt into a textured 3D model exported as GLB/FBX for game engines, with a Godot plugin that imports models straight into a scene, a Blender add-on and a REST API.
+- :money_with_wings: [Stlify](https://stlify.ai/) - AI generator for game assets: turns a concept image or text prompt into a textured 3D model exported as GLB/FBX for game engines, with a dedicated game-asset mode, a Godot 4 plugin that adds generated GLB models to your project, a Blender add-on and a REST API.
 - :money_with_wings: [Trify3D](https://trify3d.com/) - Browser-based AI 3D generator that runs Tripo3D, Meshy and Rodin side by side and exports game-ready GLB and OBJ assets.
 - :money_with_wings: [Unity Asset Exporter](https://extractunitypackage.com) - Open .unitypackage files in the browser without Unity and export models as textured GLB.
 - :free: [Womp](https://womp.com/) - A 3D intuitive and easy to use for create right in your browser
