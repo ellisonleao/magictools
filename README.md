@@ -316,6 +316,7 @@ _Set of game frameworks, engines and platforms_
 - :tada: [Dear Imgui](https://github.com/ocornut/imgui/) - A bloat-free immediate mode GUI for C++ with minimal dependencies.
 - :tada: [Defold](https://www.defold.com/) - Free 2D Game Engine for Cross-Platform Publishing
 - :tada: [DEM Net Elevation API C#](https://github.com/dem-net/DEM.Net) - Terrain generation from real data with textures, normal maps, glTF, OBJ, STL support
+- :free: [Dialogue Forge](https://dialogueforge.org/?utm_source=magictools&utm_medium=referral) - Browser-based visual editor for branching game dialogue: variables, conditions, quests and in-editor preview, exporting plain JSON for Unity, Godot, Unreal or any engine. No account needed; commercial use included.
 - :tada: [Diligent Engine](https://github.com/DiligentGraphics/DiligentEngine) - A modern cross-platform low-level graphics library that supports Direct3D11, Direct3D12, OpenGL/GLES, and Vulkan.
 - :tada: [DotRecast](https://github.com/ikpil/DotRecast) - A port of Recast & Detour, navigation mesh toolset for games, Unity3D, servers, C#.
 - :tada: [E.B.U.R.P](https://pents90.github.io/eburp/) - The Eight-Bit Universal Role Playing Engine
