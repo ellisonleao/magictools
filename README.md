@@ -181,6 +181,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [SimplePixelArt Tileset Editor](https://simplepixelart.com/tilesets/editor) - Draw auto-tile tilesets in the browser and export them as Godot TileSet (.tres) and Tiled (.tsx) files.
 - :free: [Sprite Fusion](https://spritefusion.com/) - A free level design tool to craft beautiful 2D tilemaps right in your browser using any tileset.
 - :tada: [Tiled](https://www.mapeditor.org/) - free, easy to use and flexible tile map editor.
+- :tada: [TrenchBroom](https://github.com/TrenchBroom/TrenchBroom) - Cross-platform level editor for Quake-engine games, with support for many other games and formats.
 
 #### Animation
 
