@@ -88,6 +88,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :money_with_wings: [Kenney Assets](https://kenney.nl/assets) - Royalty free assets
 - :free: [Liberated Pixel Cup assets](https://lpc.opengameart.org) - Free graphic assets of the Liberated Pixel Cup (LPC) held by the OpenGameArt forums
 - :free: [Linguabase](https://www.linguabase.org/demos.html) - A CC0 dataset of how English words relate (associations, antonyms, categories, clues and more), with playable word-game demos and the steps that build each one.
+- :free: [LivePBR](https://livepbr.com/) - 770+ CC0 4K/16-bit procedural PBR textures for game environments, 151 browser WebGPU .sbsar generators, and pixel-aligned Vertex Blend state trios with one-click Unreal Engine 5 (ORM/NormalDX), Unity HDRP, and Godot 4 exports; no signup required.
 - :free: [Matcaps](https://github.com/nidorx/matcaps#matcaps) - A Huge library of matcap textures in PNG and ZMT, organized by color.
 - :free: [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) - Browser image-to-Minecraft block blueprints with material lists, PNG plans and Java structure NBT export; no account required.
 - :free: [OpenGameArt](https://opengameart.org/) - a media repository intended for use with free software game projects.
