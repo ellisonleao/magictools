@@ -437,6 +437,7 @@ _Set of game frameworks, engines and platforms_
 - :tada: [Wave](https://waveengine.net/) - Cross-platform engine written in C#.
 - :tada: [WhiteStorm.js](https://github.com/WhitestormJS/whitestorm.js) - 3d javacript framework for building apps and games
 - :tada: [Wolf RPG Editor English](https://www.moddb.com/engines/wolf-rpg-editor) - open source editor for RPG Maker style gamesl
+- :tada: [Yarn Spinner](https://github.com/YarnSpinnerTool/YarnSpinner) - A friendly tool for writing dialogue in games.
 - :tada: [ÖbEngine](https://github.com/Sygmei/ObEngine) - 2D Game Engine with Lua Scripting made on top of SFML !
 
 ### AI
