@@ -150,6 +150,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 
 #### Texture Tools
 
+- :free: [BlenderAPI Normal Map Generator](https://blenderapi.com/render-glossary/shaders/normal-map-generator) - Turn a height map or photo into normal, height, AO, curvature and roughness maps in the browser, preview them on a lit 3D mesh, and export OpenGL (Unity, Godot) or DirectX (Unreal) normal map PNGs. Nothing is uploaded.
 - :money_with_wings: [DDS Tools](https://ddstools.com/) - Browser-based DDS texture toolkit with a free viewer for mipmaps, channels, cubemap faces and texture metadata. Converts images to DDS and DDS to PNG or JPG locally, with compression, mipmap and normal-map settings.
 - :moneybag: [FilterForge](https://www.filterforge.com/) - A plugin for Adobe Photoshop that allows you to build your own filters.
 - :money_with_wings: [GameShipKit Sprite Normal Map](https://gameshipkit.com/tools/sprite-normal-map/) - Generate normal maps from 2D sprites for lit 2D scenes.
