@@ -402,6 +402,7 @@ _Set of game frameworks, engines and platforms_
 - :tada: [PuzzleScript](https://www.puzzlescript.net/) - open-source HTML5 puzzle game engine.
 - :tada: [PyGame-CE](https://pyga.me/docs/index.html) - Pygame - Community Edition is a FOSS Python library for multimedia applications (like games). Built on top of the excellent SDL library
 - :tada: [Pyxel](https://github.com/kitao/pyxel) - a retro game engine for Python.
+- :money_with_wings: [Quarry](https://thestoryshack.com/writer/interactive-story-maker/) - Browser editor for building and playtesting text adventures with inventory, stats and conditional choices.
 - :tada: [Rajawali](https://github.com/Rajawali/Rajawali) - Android OpenGL ES 2.0/3.0 Engine
 - :tada: [raylib](https://www.raylib.com/) - a simple and easy-to-use library to enjoy videogames programming, hardware accelerated with OpenGL (1.1, 2.1, 3.3 or ES 2.0)
 - :tada: [Ren'Py](https://www.renpy.org/) - An open-source visual novel engine using the Python language in simplified form. It supports Windows, Mac OS X, Linux, Android and iOS.
