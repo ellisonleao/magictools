@@ -161,6 +161,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :money_with_wings: [SkyboxMaker](https://skyboxmaker.com) - Procedural space and sky skyboxes in the browser (nebulae, galaxies, planets, atmosphere), exported as panorama or cubemap in PNG, HDR or EXR for Godot, Unity, Unreal and Roblox. Free editor and 2K exports, paid HD packs. Code written with Claude.
 - :tada: [Sprite Fusion Sprite Normals](https://github.com/Hugo-Dz/spritefusion-sprite-normals) - Generate normal maps from pixel art sprites and animations.
 - :free: [SpriteForge Pixel Art Normal Map](https://www.spriteforge.tech/pixel-art-normal-map) - Free browser normal map generator for pixel art sprites and sheets, with a moving-light preview and per-colour height; PNG for Unity and Godot, nothing uploaded.
+- :money_with_wings: [SpriteJuice Lab](https://merx-studio.itch.io/spritejuice-lab) - Browser-based tool (free playable demo, paid offline HTML edition) that adds procedural juice FX animations and generates tangent-space normal, specular and AO maps for 2D sprites with live Blinn-Phong lighting and OpenGL/DirectX export.
 
 #### Character Generators
 
