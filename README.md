@@ -435,6 +435,7 @@ _Set of game frameworks, engines and platforms_
 - :tada: [vectarine](https://github.com/vanyle/vectarine/) - Vectarine is a cross-platform game engine focusing on fast prototyping and having fun. Write games using Luau and extend the engine with Rust modules.
 - :tada: [voxel.js](http://voxeljs.com/) - voxel.js is a collection of projects that make it easier than ever to create 3D voxel games like Minecraft all in the browser.
 - :tada: [Wave](https://waveengine.net/) - Cross-platform engine written in C#.
+- :tada: [WeedJS (Web Engine for Enhanced Dynamics)](https://github.com/brotochola/Web-Engine-for-Enhanced-Dynamics) - Multithreaded 2D game engine for the browser: every system in its own Web Worker sharing memory, Box2D 3 and LiquidFun on WebAssembly threads, WebGL and WebGPU.
 - :tada: [WhiteStorm.js](https://github.com/WhitestormJS/whitestorm.js) - 3d javacript framework for building apps and games
 - :tada: [Wolf RPG Editor English](https://www.moddb.com/engines/wolf-rpg-editor) - open source editor for RPG Maker style gamesl
 - :tada: [ÖbEngine](https://github.com/Sygmei/ObEngine) - 2D Game Engine with Lua Scripting made on top of SFML !
