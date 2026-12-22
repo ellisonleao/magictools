@@ -514,6 +514,7 @@ _Audio editors, sounds collections and more._
 - :free: [Bosca Ceoil](https://boscaceoil.net/) - Online (and also desktop) music producer made by Terry Cavanagh. Simple, intuitive, has a distinctive retro-ish sound.
 - :free: [ChipTone](https://sfbgames.com/chiptone/) - Online sound effect generator
 - :money_with_wings: [CICA AUDIO](https://cicaaudio.com/) - AI sound effect generator for games and UI. Analyzes gameplay recordings, detects sound events, and generates synchronized WAV files.
+- :free: [FireVoice](https://firevoice.fabwaseem.com) - Offline voice studio for game dialogue and sound effects: text to speech, multi-speaker scripts, voice cloning and dubbing. MIT; some downloadable models are non-commercial.
 - :free: [Famistudio](https://github.com/BleuBleu/FamiStudio) - FamiStudio NES Music Editor.
 - :free: [FamiTracker](https://github.com/Dn-Programming-Core-Management/Dn-FamiTracker) - free windows tracker for producing music for the NES/Famicom-systems.
 - :free: [Game SFX Loudness Normalizer & Preview](https://capsulekit.pages.dev/sfx-loudness-normalizer/) - Measure peak, RMS and BS.1770 loudness of game SFX, preview a normalize, and download a WAV, all in your browser.
