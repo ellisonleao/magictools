@@ -198,6 +198,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :money_with_wings: [SlotVFX](https://slotvfx.com/) - Desktop editor for particles and game VFX with Spine support. Free to use; exports for Pixi, Phaser, Cocos Creator and WebGL2 need a paid plan.
 - :moneybag: [Spine](https://esotericsoftware.com/) - Spine is dedicated to 2D animation, providing an efficient workflow both for creating amazing animation and for integrating it into your games.
 - :moneybag: [Spriter Pro](https://brashmonkey.com/download-spriter-pro/) - Modern tool for sprite animation.
+- :money_with_wings: [VFX Studio](https://vfx.mariwechka.org/) - Browser-based procedural 2D game VFX and sprite sheet editor with three free editable effects, 50 paid recipes, transparent PNG, JSON and Godot SpriteFrames export. Code developed with AI assistance; visuals are rendered procedurally.
 - :money_with_wings: [VfxSmith](https://vfxsmith.com/) - AI pixel art VFX generator for games with chat refinement, editable effect components, and sprite sheet, JSON, GIF, PNG sequence and Godot 4 exports; free library and editing, paid AI generation after initial credits.
 
 #### Vector/Image Editor
