@@ -109,6 +109,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [TextureKing](https://www.textureking.com/) - Free material stock textures
 - :money_with_wings: [Vecteezy](https://www.vecteezy.com/) - Free Vector Art.
 - :free: [Verdant 00 Free Tileset Sampler](https://csaf.itch.io/verdant-00-sample) - 878 top down 16x16 pixel art tiles, including 16 complete 47 mask autotile sets, with importers for RPG Maker MZ, Tiled and Godot; royalty free for commercial use, no credit required. Drawn by a procedural pixel engine written with an AI assistant, no image generators.
+- :moneybag: [Working Harbor Bundle](https://souphasknees.gumroad.com/l/cuoczf) - 87 modular dock, quay, shipyard and port props in GLB and editable Blender files, with six animation loops and six reusable tileable materials. Commercial finished projects permitted; raw redistribution prohibited. AI-assisted scripting, modeling, materials and animation.
 
 
 #### Spritesheet Tools
