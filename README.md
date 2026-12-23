@@ -101,6 +101,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [Reiner's Tilesets](https://www.reinerstilesets.de/) - A blog with free 2D and 3D graphics.
 - :free: [SceneCrate Free 3D Game Assets](https://scenecrate.com/free-3d-game-assets) - Nine walkable CC0 1.0 3D browser-game scenes (buildings, heightfield terrain, and static props) in two measured GLB tiers, with JSON colliders and offline Three.js examples; no account required.
 - :free: [Sketchfab](https://sketchfab.com/) - Publish & embed interactive 3D models.
+- :money_with_wings: [Smokebox Pixel](https://littledungeons.itch.io/smokebox-pixel) - 24 pixel art explosions, fires, smoke and dust effects for games, each in 3 sizes and 8 palettes, as PNG strips and Godot 4 SpriteFrames, with a free sample. Rendered from 3D fluid simulations by code an AI agent wrote, no image generators.
 - :free: [SpriteForge Image to Pixel Art](https://www.spriteforge.tech/image-to-pixel-art) - Free browser image-to-pixel-art converter: 16-128 px wide, 4-32 colours or palettes like PICO-8, dithering and outline; PNG download, nothing uploaded.
 - :free: [SpriteLib](https://www.widgetworx.com/spritelib/) - a collection of static and animated graphic objects (also commonly known as sprites).
 - :free: [StickyPNG](https://www.stickpng.com/) - Free transparent PNG images.
@@ -194,6 +195,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :moneybag: [Mixamo](https://www.mixamo.com/#/) - tool for auto auto rigging and animation of 3D humanoid models,
 - :tada: [NixieFX](https://nixiefx.com/) - Free browser-based particle and VFX editor for Three.js and PixiJS web games, with an open-source runtime.
 - :tada: [Pixel Composer](https://github.com/Ttanasart-pt/Pixel-Composer) - Powerful node-based VFX editor for pixel art
+- :money_with_wings: [Pixel Smoke Maker](https://littledungeons.itch.io/pixel-smoke-maker) - Free browser generator for pixel art smoke, fire and explosions, run by a small smoke simulation and saved as PNG sprite sheets or GIF. The paid offline edition makes batches with Godot 4 SpriteFrames. Code written by an AI agent, no image generators.
 - :moneybag: [Riggy](https://riggyapp.com/) - AI rigs a layered PSD into a Spine 4.2 skeleton with animations from a text description; exports plain skeleton.json and atlas.
 - :money_with_wings: [SlotVFX](https://slotvfx.com/) - Desktop editor for particles and game VFX with Spine support. Free to use; exports for Pixi, Phaser, Cocos Creator and WebGL2 need a paid plan.
 - :moneybag: [Spine](https://esotericsoftware.com/) - Spine is dedicated to 2D animation, providing an efficient workflow both for creating amazing animation and for integrating it into your games.
