@@ -706,5 +706,6 @@ _Online courses, tutorials, screencasts_
 ### Computer Graphics
 
 - :free: [3D Game Shaders For Beginners](https://github.com/lettier/3d-game-shaders-for-beginners)
+- :free: [GameDevDex](https://gamedevdex.com/) - Free interactive visual glossary of game-development terms, with live tunable demos, 15 progressive 3D shader labs (Blender, Three.js, Godot 4) and 28 game genre guides, in 8 languages.
 - :free: [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291)
 - :moneybag: [Interactive Computer Graphics](https://www.coursera.org/learn/interactive-computer-graphics)
