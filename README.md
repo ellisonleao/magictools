@@ -156,6 +156,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [Live Normal](https://tenebrislab.github.io/livenormal/) - An Android and iOS app for generating seamless materials on the go. You take a photo, and Live Normal creates a tile-able texture and generates texture maps ready for a PBR engine of your choice.
 - :free: [Nebula Forge](https://nebulakit.itch.io/nebula-forge) - Browser-based procedural nebula background generator with adjustable controls and PNG export. Runs locally without signup.
 - :free: [Normal Map Bench](https://normalmapbench.com/) - Generate tangent-space normal maps for game textures from height images in the browser, with a live lighting preview and OpenGL or DirectX PNG export.
+- :free: [Oddwave Sky Forge](https://oddwavelab.com/forge/) - Browser-based procedural 4K/8K 16-bit EXR space HDRI and Split-IBL generator with Blender, Unity, and Godot importers. Runs locally with no signup and free commercial use.
 - :free: [PD Sigil Forge](https://pixeldreamerstudio.itch.io/pd-sigil-forge) - Free browser generator of game-ready magic circles, xianxia formations, sci-fi holo rings, kamon crests and paper talismans for spell VFX; transparent PNG + spin sheets.
 - :moneybag: [PixPlant](https://www.pixplant.com/) - PixPlant is a smart 3D texturing tool that creates high quality normal, displacement, specular maps and seamless textures from photos.
 - :money_with_wings: [SkyboxMaker](https://skyboxmaker.com) - Procedural space and sky skyboxes in the browser (nebulae, galaxies, planets, atmosphere), exported as panorama or cubemap in PNG, HDR or EXR for Godot, Unity, Unreal and Roblox. Free editor and 2K exports, paid HD packs. Code written with Claude.
@@ -216,6 +217,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [Multipaint](https://multipaint.kameli.net) - A cross-platform (Win, Linux, Mac) image editor/painter which covers the color limitations of 8-bit machines (like C64, ZX Spectrum etc.)
 - :free: [MyOnlineImages Pixel & Sprite Studio](https://myonlineimages.top/category/pixel/) - Browser-local collection of 23+ open-source pixel art, sprite sheet, and tileset extrusion editors for 2D game development; free, no signup, nothing uploaded.
 - :free: [NormalPainter](https://winteralexander.itch.io/normalpainter) - An editor for hand painting stylized normal maps with graphical tablet and joystick support
+- :free: [Oddwave EXR Viewer](https://oddwavelab.com/tools/exr-viewer/) - Local zero-upload 16/32-bit OpenEXR viewer for game and VFX textures with multilayer passes, ACEScg/AgX tone mapping, exposure EV, and NaN/Inf detection.
 - :money_with_wings: [Paint.NET](https://www.getpaint.net/) - Paint.NET is free image and photo editing software for PCs that run Windows.
 - :free: [Palette Swapper](https://atelier10e.github.io/agents-web/agent-a/palette-swap/) - Free browser tool to recolour pixel-art sprites and apply Lospec palettes; PNG zip export. Files stay on your device.
 - :money_with_wings: [Pic2SVG](https://pic2svg.com/) - Raster-to-vector tracing preview for inspecting flat artwork intended for game icons or UI. Free anonymous split preview and enlarged view; downloads require Pro. Images are processed on the server.
@@ -522,6 +524,7 @@ _Audio editors, sounds collections and more._
 - :free: [MadTracker](https://www.madtracker.org/main.php) - a powerful and efficient approach to making music. Versatility and compatibility are guaranteed due to full VST™, ASIO™ and ReWire™ support.
 - :tada: [MilkyTracker](https://github.com/milkytracker/MilkyTracker) - open source tracker for Mac/Linux/Windows platforms.
 - :tada: [musagi](https://www.drpetter.se/project_musagi.html) - open source, fairly large and sophisticated music editor and synthesizer
+- :money_with_wings: [Oddwave Signal Forge](https://oddwavelab.com/tools/signal-forge/) - Procedural WebAudio sci-fi UI and HUD sound synthesizer with instant WAV export directly in the browser (free web synth, optional desktop Pro pack).
 - :money_with_wings: [Remove Audio Noise Remover](https://remove-audio.com/tools/remove-background-noise) - Clean hiss, hum, wind and crowd noise out of voice lines, dialogue and trailer voice-overs with AI, free in the browser (optional paid Cloud mode for long files).
 - :moneybag: [Resemble](https://www.resemble.ai/) - Resemble's voice cloning engine within Unity
 - :free: [Robot Voice Maker](https://robotvoicemaker.com/) - Free browser-based robotic NPC voice generator, 1982 SAM retro formant synthesizer, 16-band vocoder, and 8-bit bitcrusher for indie game dialogue and sci-fi SFX, with WAV (lossless) and MP3 export and royalty-free commercial use (no signup required).
