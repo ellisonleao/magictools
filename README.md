@@ -545,6 +545,7 @@ _Blogs, portals, magazines and more_
 ### Blogs and Portals
 
 - [Amit's Game Programming](https://www.redblobgames.com/)
+- [Demosnack](https://demosnack.com/) - Playable indie demo directory (43k+ free Steam demos, open playtests, and browser builds) with free tools for indie developers (WebGL/HTML5 build validator, Steam page checklist, tag analyzer, and festival calendar).
 - [Designer Notes](https://www.designer-notes.com/)
 - [Emanuele Feronato's Blog](https://www.emanueleferonato.com/)
 - [Gamasutra](https://www.gamasutra.com/)
