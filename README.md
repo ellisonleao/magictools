@@ -566,6 +566,7 @@ _Blogs, portals, magazines and more_
 - [Open Web Arcade](https://openwebarcade.com/) - Free directory of open-source browser games; developers list a link or upload a zip up to 50 MB to run sandboxed.
 - [Polygon](https://www.polygon.com/)
 - [Real-Time Rendering](https://www.realtimerendering.com/)
+- [SameRound](https://sameroundgames.com/for-creators/) - Free human-verified directory of no-download multiplayer and daily browser games; indie developers can submit a game page with no SDK lock-in, no revenue cut, and direct outbound links to their hosted game.
 - [TIGSource](https://www.tigsource.com/)
 - [Tripo 3D Games](https://www.tripo3d.ai/3d-games) - Free 3D browser games, 113 in 14 genres, made with AI game makers and coding agents; some game pages list the AI-generated 3D models they use. No download or sign-up.
 - [WEBQ3 Gaming](https://webq3.games/for-creators) - Publish HTML5/WebAssembly browser games for free, with a game page, creator profile and playtest rounds.
