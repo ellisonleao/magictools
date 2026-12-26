@@ -86,6 +86,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [Iconmonstr](https://iconmonstr.com/) - Another free icons resource for your games.
 - :free: [JadeRealms](https://3dmodelhub.io/models/) - Free GLB/Blender game models with browser previews; AI-assisted JadeRealms assets use custom commercial-use terms restricting raw redistribution. Other collections keep their source licenses.
 - :money_with_wings: [Kenney Assets](https://kenney.nl/assets) - Royalty free assets
+- :money_with_wings: [Lantern & Rocket Game Assets](https://samautogear-commits.github.io/game-assets/) - Low poly 3D models (town, space, dungeon, nature), effects, skies, PBR surfaces and sounds for Godot, Unity, Unreal and Blender. Free samples of every pack; whole packs are $1. Computed by code written with AI help.
 - :free: [Liberated Pixel Cup assets](https://lpc.opengameart.org) - Free graphic assets of the Liberated Pixel Cup (LPC) held by the OpenGameArt forums
 - :free: [Linguabase](https://www.linguabase.org/demos.html) - A CC0 dataset of how English words relate (associations, antonyms, categories, clues and more), with playable word-game demos and the steps that build each one.
 - :free: [Matcaps](https://github.com/nidorx/matcaps#matcaps) - A Huge library of matcap textures in PNG and ZMT, organized by color.
