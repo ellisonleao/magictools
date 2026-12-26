@@ -68,6 +68,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 
 #### Assets/Placeholders
 
+- :free: [100 Free RPG Item Icons](https://paperworktools.itch.io/free-rpg-item-icons) - 20 items in 5 rarities, 16 to 48 px PNG, with sheets, JSON and 32 px Godot 4 files, free for commercial use without credit. Drawn by code that an AI agent (Claude) wrote, with no image generator.
 - :free: [2D Cartoon Mobile Game UI Pack](https://graphicburger.com/mobile-game-gui/) - cartoon user interface asset pack. It comes as a layered psd file.
 - :free: [3DTexel](https://3dtexel.com/free-library/) - 1,600+ handmade CC0 assets: seamless PBR materials (incl. stylized), HDRIs, decals, 3D models and IES lights. A free account may be required for some downloads.
 - :free: [420 Pixel Art Icons for RPGs](https://7soul1.deviantart.com/art/420-Pixel-Art-Icons-for-RPG-129892453) - Set of 420 RPG icons, free for commercial use.
@@ -167,6 +168,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [AvatarSay Fantasy NPC Generator](https://avatarsay.com/fantasy-npc-generator?ref=awesome-magictools&utm_medium=awesome-list&utm_campaign=mcp) - Browser-based fantasy and RPG NPC character generator with randomized ancestry, roles, traits, and portrait prompts for game development and tabletop campaigns (no signup required).
 - :free: [Charas](http://charas-project.net/index.php) - Charas is a charset generator for RPG Maker.
 - :money_with_wings: [GameShipKit 2D Character Rigging](https://gameshipkit.com/tools/character-rigging/) - Rig a 2D character in the browser and export idle, walk and attack animations as sprite sheets.
+- :money_with_wings: [Wrigglers](https://paperworktools.itch.io/wrigglers) - Browser generator for animated side-view pixel monsters (8 kinds, 5 animations); the free demo exports slime and beetle idle and move as PNG, and the paid version adds the other kinds and animations, GIF and Godot 4 export. Written by an AI agent (Claude).
 
 #### Tile/Level Editors
 
