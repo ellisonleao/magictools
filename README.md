@@ -617,6 +617,7 @@ _Blogs, portals, magazines and more_
 
 ### Game Jams
 
+- [Duomika AI Game Jam](https://duomika.com/jam) - Seasonal cash-prize HTML5 & AI browser game jam with 10-second free ad-free hosting and Remote MCP publishing.
 - [Fright Queue Horror Jam Tracker](https://frightqueue.thejurn.com/jams/) - Nightly-updated tracker of horror game jams on itch.io
 - [Game jams on itch.io](https://itch.io/jams) - Listing of itch.io game jams
 - [Game Off](https://gameoff.github.com) - GitHub's game jam :octocat:
