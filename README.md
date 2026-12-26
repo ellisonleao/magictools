@@ -250,6 +250,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :money_with_wings: [Almighty](https://almighty.you/) - Browser AI 3D game asset generator (textured GLB, Draco Compact GLB, Mixamo-ready FBX with embedded textures, and STL) plus free local 3D file tools (GLB/FBX/OBJ/STL/USDZ/VRM converter, Draco compressor, and Mixamo animation merger).
 - :tada: [Blender](https://www.blender.org/) - The free software and open-source 3D grate of the world
 - :money_with_wings: [Daz 3D](https://www.daz3d.com/) - A 3D software allows you to easily create custom scenes and characters in seconds.
+- :money_with_wings: [fix3d](https://fix3d.dev/) - Check a 3D model for game use in the browser: wrong scale, holes, flipped faces and too many triangles, then fix it for Unity or Unreal. Checks are free without sign-up, the first 3 fixes are free.
 - :tada: [Inca](https://incacad.com) - Free, open-source 3D modeling, animation and rendering app that works like Maya 2020, with OBJ, FBX, glTF and STL import.
 - :free: [MakeHuman](http://www.makehumancommunity.org/)
 - :moneybag: [Maya](https://www.autodesk.com/products/maya/overview)
