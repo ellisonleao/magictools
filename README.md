@@ -501,6 +501,7 @@ _Audio editors, sounds collections and more._
 - :free: [Purple Maple Anime Game BGM](https://bgm.ai-purplemaple.com/) - 60 seamless-loop anime and JRPG game BGM tracks across 10 genres in 48 kHz OGG (-16 LUFS); 40 CC0 1.0 (no credit required) and 20 CC BY 4.0, free for commercial use with no signup. Created with open-source ACE-Step 1.5 and bar-aligned with equal-power crossfades for click-free looping.
 - :money_with_wings: [RFTracks](https://rftracks.com/use-cases/gaming) - Royalty free music for games made with AI tools, filterable by mood, genre and tempo, MP3 downloads; free for commercial games with a credit link to RFTracks, paid plans without credit.
 - :free: [SFXMint](https://sfxmint.com/) - CC0 game and UI sound effects in WAV/MP3; AI-generated or procedurally synthesized, with no signup required for library downloads.
+- :free: [Soft Night Station UI LITE](https://opendoordata.itch.io/soft-night-station-ui-lite) - 12 calm UI and notification sounds (WAV/OGG), synthesized from code with no generative audio model; free for commercial games, credit optional.
 - :free: [SoundBible.com](https://soundbible.com/) - Royalty-free, searchable archive of sound effects under various licenses.
 - :free: [Soundza](https://soundza.com/) - Thousands of free game sound effects, music loops and ambience in WAV/MP3, made by people rather than AI; free for commercial use, no attribution needed. Free API and MCP server.
 
