@@ -545,6 +545,7 @@ _Blogs, portals, magazines and more_
 ### Blogs and Portals
 
 - [Amit's Game Programming](https://www.redblobgames.com/)
+- [ArcadeSlip](https://arcadeslip.mickey.games/) - Free 30-day public playtests for single-file HTML games with a QR code and a screenshot from Chrome.
 - [Designer Notes](https://www.designer-notes.com/)
 - [Emanuele Feronato's Blog](https://www.emanueleferonato.com/)
 - [Gamasutra](https://www.gamasutra.com/)
