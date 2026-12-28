@@ -503,6 +503,7 @@ _Audio editors, sounds collections and more._
 - :free: [SFXMint](https://sfxmint.com/) - CC0 game and UI sound effects in WAV/MP3; AI-generated or procedurally synthesized, with no signup required for library downloads.
 - :free: [SoundBible.com](https://soundbible.com/) - Royalty-free, searchable archive of sound effects under various licenses.
 - :free: [Soundza](https://soundza.com/) - Thousands of free game sound effects, music loops and ambience in WAV/MP3, made by people rather than AI; free for commercial use, no attribution needed. Free API and MCP server.
+- :money_with_wings: [WavStock](https://wavstock.com/for-indie-game-devs/) - AI generator for game sound effects and seamless ambience or music loops from a text description, delivered as WAV and MP3 with a royalty-free license for commercial games; one-time packs from $5, plus a free library of sounds and loops with 2 downloads a day on a free account.
 
 ### Music and Audio Editors
 
