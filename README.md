@@ -101,6 +101,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [Reiner's Tilesets](https://www.reinerstilesets.de/) - A blog with free 2D and 3D graphics.
 - :free: [SceneCrate Free 3D Game Assets](https://scenecrate.com/free-3d-game-assets) - Nine walkable CC0 1.0 3D browser-game scenes (buildings, heightfield terrain, and static props) in two measured GLB tiers, with JSON colliders and offline Three.js examples; no account required.
 - :free: [Sketchfab](https://sketchfab.com/) - Publish & embed interactive 3D models.
+- :free: [Sprite Bodega – Working Shop Essentials](https://spritebodega.itch.io/west-meridian-working-shop-essentials) - 12 matching 16px-grid modern shop sprites with stocked/empty shelf and display states, PNGs, padded atlas, Tiled example and Godot 4.8 sample room. AI-assisted artwork, code and documentation; free for personal and commercial games under the included license, no standalone asset redistribution.
 - :free: [SpriteForge Image to Pixel Art](https://www.spriteforge.tech/image-to-pixel-art) - Free browser image-to-pixel-art converter: 16-128 px wide, 4-32 colours or palettes like PICO-8, dithering and outline; PNG download, nothing uploaded.
 - :free: [SpriteLib](https://www.widgetworx.com/spritelib/) - a collection of static and animated graphic objects (also commonly known as sprites).
 - :free: [StickyPNG](https://www.stickpng.com/) - Free transparent PNG images.
