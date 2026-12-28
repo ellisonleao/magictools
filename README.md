@@ -634,6 +634,7 @@ _Blogs, portals, magazines and more_
 - :money_with_wings: [Gamifying](https://gamifying.dev/) - Browser workspace for game design: characters, quests, items and lore as linked entries, with Kanban board, timeline and JSON export.
 - :money_with_wings: [HacknPlan](https://hacknplan.com/) - Project management for game developers
 - :money_with_wings: [IMS Creators](https://ims.cr5.space/) - Game Design driven Project Management Tool
+- :moneybag: [Indie Game Release QA Kit](https://smoddox.itch.io/indie-game-release-qa-kit) - 51 manual pre-release checks, bug and playtest logs, and an offline HTML and CSV evidence workbench for indie game developers.
 - :free: [Indiely](https://getindiely.com/) - Browser tools for Steam store page analysis, capsule artwork preparation, and launch checklists.
 - :money_with_wings: [Kanbanq](https://www.kanbanq.app/) - Kanban board for game dev teams with cycles, Tasks for later, 3D model and audio previews on cards, and an AI assistant.
 - :free: [Manalens Tools](https://manalens.dev/tools?utm_source=magictools&utm_medium=referral&utm_campaign=directory) - 80+ free, no-login browser tools for Steam and itch.io devs: Steam page grader, capsule maker and preview, UTM link builder, sales estimator, regional pricing, sale calendar, Next Fest prep, and wishlist calculators.
