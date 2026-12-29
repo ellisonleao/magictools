@@ -251,6 +251,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :tada: [Blender](https://www.blender.org/) - The free software and open-source 3D grate of the world
 - :money_with_wings: [Daz 3D](https://www.daz3d.com/) - A 3D software allows you to easily create custom scenes and characters in seconds.
 - :tada: [Inca](https://incacad.com) - Free, open-source 3D modeling, animation and rendering app that works like Maya 2020, with OBJ, FBX, glTF and STL import.
+- :moneybag: [Low Poly City Generator](https://tanglement.ai/low-poly-city-generator/?utm_source=magictools&utm_medium=directory&utm_campaign=visitors-1229) - Blender add-on that builds a stylised low poly city along the streets you draw, with glTF and FBX export for game engines.
 - :free: [MakeHuman](http://www.makehumancommunity.org/)
 - :moneybag: [Maya](https://www.autodesk.com/products/maya/overview)
 - :free: [Mint Collision Mesh Generator](https://mint.gg/collision-mesh-generator) - Make game collision from a GLB, OBJ, FBX or STL in the browser: convex hulls, boxes, spheres or capsules, with Unreal (UCX_) or Godot names or a JSON; free, no signup, nothing uploaded.
