@@ -97,6 +97,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [Pixelicious](https://www.pixelicious.xyz/) - Image-to-Pixel Art converter.
 - :money_with_wings: [PlainTextures](https://www.plaintextures.com/) - Free high resolution textures, brushes and photos
 - :free: [Poly Pizza](https://poly.pizza) - 6000+ free low poly models
+- :free: [Prefectures Japanese Patterns](https://www.prefecturestea.com/japanese-patterns) - 53 seamless traditional Japanese wagara pattern tiles (27 geometric, 26 nature: seigaiha, asanoha, shippo, ichimatsu, kikko, sakura) as CC0 SVG and PNG with ZIP packs and JSON/CSV catalogs, no signup required.
 - :free: [Quaternius](https://quaternius.com/) - Thousands of free CC0 low-poly 3D models and animated characters.
 - :free: [Reiner's Tilesets](https://www.reinerstilesets.de/) - A blog with free 2D and 3D graphics.
 - :free: [SceneCrate Free 3D Game Assets](https://scenecrate.com/free-3d-game-assets) - Nine walkable CC0 1.0 3D browser-game scenes (buildings, heightfield terrain, and static props) in two measured GLB tiers, with JSON colliders and offline Three.js examples; no account required.
