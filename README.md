@@ -187,7 +187,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :moneybag: [Animate4Me](https://animate4me.com/) - Turns a text prompt or an image into a Spine 4.2 animation with bones and weighted meshes for 2D game symbols, objects and characters; previews in the browser and exports skeleton.json, atlas and PNG pages.
 - :moneybag: [AnimKit](https://www.nasrtech.dev/animkit) - Maya animation toolkit with live tweening, smart keys, motion trails, a pose library and Mixamo retargeting. An affordable animBot alternative.
 - :money_with_wings: [Cascadeur](https://cascadeur.com/) - Powerful physics-based 3D character animation
-- :money_with_wings: [Cosindra MotionSmith](https://cosindra.ai/motionsmith/free-animations) - Library of over 1,300 AI-generated character animations on the Unreal Engine 5 Manny skeleton, as FBX, GLB or BVH; one take of each is free with an account, up to 5 a day, other takes are paid.
+- :money_with_wings: [Cosindra MotionSmith](https://cosindra.ai/motionsmith/free-animations) - Library of over 1,300 AI-generated character animations on the Unreal Engine 5 Manny skeleton, as FBX, GLB or BVH; one take of each is free with an account, up to 5 a day, most other takes are paid.
 - :moneybag: [Fusion Character Animator](http://loopengo.free.fr/) - small tool for Clickteam Fusion 2.5 to facilitate the animation of 2D character sprites for developers.
 - :free: [GameAsset.net](https://gameasset.net/) - 10,000+ free CC0 character animations, previewable in 3D with GLB download.
 - :free: [GraphicsDale](https://graphicsgale.com/us/) - Powerful tool for spriting and pixel art.
