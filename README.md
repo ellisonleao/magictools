@@ -129,6 +129,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :money_with_wings: [Puff](https://cs5475.itch.io/puff) - Preview pixel-art explosions and spell hits in the browser. The paid offline tool exports PNG sprite sheets, Godot 4 SpriteFrames and RPG Maker MV/MZ animations.
 - :free: [ShoeBox](http://renderhjs.net/shoebox/) - Adobe Air based app with game and ui related tools.
 - :tada: [SnowB Bitmap Font](https://snowb.org/) - Bitmap font generator
+- :money_with_wings: [Spinsheet](https://davtianosarus.itch.io/spinsheet) - Turns animated GLB, glTF or OBJ models into pixel art sprite sheets with up to 32 directions. Free browser demo; the paid offline version exports PNG + JSON, normal maps and GIFs.
 - :free: [Sprite Sheet Builder](https://spritesheetbuilder.com/) - Free browser-based sprite sheet maker: pack frames, split atlases, convert GIFs, export PNG + JSON/XML for Unity, Godot, Phaser and FNF.
 - :free: [Sprite Sheet Slicer](https://capsulekit.pages.dev/sprite-sheet-slicer/) - Slice a sprite sheet by grid or cell size, preview the animation, and export PNG frames plus a Godot- and Unity-friendly JSON atlas.
 - :free: [SpriteCanvas Sprite Sheet Tools](https://spritecanvas.com/tools/) - Free browser tools that slice a sprite sheet into frames, pack images into a sheet, convert GIFs to sheets and back, and turn MP4/WebM clips into sheets with a JSON atlas. Files stay on your device; no account needed.
@@ -171,6 +172,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 #### Tile/Level Editors
 
 - :moneybag: [AutoTileGen](https://pixelatto.com) - AutoTileGen is an automatic tileset generator for 2D game terrains.
+- :money_with_wings: [Fortyseven](https://davtianosarus.itch.io/fortyseven) - Builds a 47-tile autotile set from one ground texture, with a live map to test it. Free browser demo; the paid offline version exports PNG tilesets with JSON.
 - :money_with_wings: [GameShipKit Autotile Generator](https://gameshipkit.com/tools/autotile-generator/) - Make blob and RPG Maker style autotiles from two textures, with Godot 4 and Tiled tilesets.
 - :money_with_wings: [GameShipKit Map Generator](https://gameshipkit.com/tools/map-generator/) - Seeded dungeon, cave and island maps, exported as PNG, Tiled JSON and CSV.
 - :tada: [LDtk](https://deepnight.net/tools/ldtk-2d-level-editor/) - LDtk is an open-source 2D level editor for indie devs, with a strong focus on user-friendliness.
@@ -249,6 +251,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :moneybag: [3ds Max](https://www.autodesk.com/products/3ds-max/overview)
 - :money_with_wings: [Almighty](https://almighty.you/) - Browser AI 3D game asset generator (textured GLB, Draco Compact GLB, Mixamo-ready FBX with embedded textures, and STL) plus free local 3D file tools (GLB/FBX/OBJ/STL/USDZ/VRM converter, Draco compressor, and Mixamo animation merger).
 - :tada: [Blender](https://www.blender.org/) - The free software and open-source 3D grate of the world
+- :money_with_wings: [Crunchmesh](https://davtianosarus.itch.io/crunchmesh) - Reduces GLB, glTF or OBJ models to PS1-style low poly with small limited-palette textures, keeping bones and animations. Free browser demo; the paid offline version exports GLB and OBJ.
 - :money_with_wings: [Daz 3D](https://www.daz3d.com/) - A 3D software allows you to easily create custom scenes and characters in seconds.
 - :tada: [Inca](https://incacad.com) - Free, open-source 3D modeling, animation and rendering app that works like Maya 2020, with OBJ, FBX, glTF and STL import.
 - :free: [MakeHuman](http://www.makehumancommunity.org/)
