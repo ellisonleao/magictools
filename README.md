@@ -564,6 +564,7 @@ _Blogs, portals, magazines and more_
 - [Mod DB](https://www.moddb.com/)
 - [neme.world](https://neme.world/) - Publish browser games with version history, rollback, player feedback, and playtest reports.
 - [Open Web Arcade](https://openwebarcade.com/) - Free directory of open-source browser games; developers list a link or upload a zip up to 50 MB to run sandboxed.
+- [PlayShouyou](https://play.shouyou.me/developers/) - Lightweight AI and indie game directory where developers publish link-out cards for HTML5/WebGL, Steam, and itch.io releases, claim pre-listed pages via Google sign-in, and generate static SVG badges.
 - [Polygon](https://www.polygon.com/)
 - [Real-Time Rendering](https://www.realtimerendering.com/)
 - [TIGSource](https://www.tigsource.com/)
