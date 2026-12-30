@@ -167,7 +167,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [AvatarSay Fantasy NPC Generator](https://avatarsay.com/fantasy-npc-generator?ref=awesome-magictools&utm_medium=awesome-list&utm_campaign=mcp) - Browser-based fantasy and RPG NPC character generator with randomized ancestry, roles, traits, and portrait prompts for game development and tabletop campaigns (no signup required).
 - :free: [Charas](http://charas-project.net/index.php) - Charas is a charset generator for RPG Maker.
 - :money_with_wings: [GameShipKit 2D Character Rigging](https://gameshipkit.com/tools/character-rigging/) - Rig a 2D character in the browser and export idle, walk and attack animations as sprite sheets.
-- :free: [Pixel Cat Maker](https://workcat.app/en/pixel-cat-maker/) - Browser-based 32×32 cat sprite maker with sitting, walking and sleeping animations; exports transparent PNG, GIF and sprite sheets. No account; free for personal, non-commercial use.
+- :free: [Pixel Cat Maker](https://workcat.app/en/pixel-cat-maker/) - Browser-based 32×32 cat sprite maker for personal, non-commercial 2D games, with sitting, walking and sleeping animations; exports transparent PNG, GIF and sprite sheets. No account required.
 
 #### Tile/Level Editors
 
