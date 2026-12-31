@@ -706,5 +706,6 @@ _Online courses, tutorials, screencasts_
 ### Computer Graphics
 
 - :free: [3D Game Shaders For Beginners](https://github.com/lettier/3d-game-shaders-for-beginners)
+- :tada: [Game Development Library](https://tecnicas-visuais-jogos.vercel.app/) - 59 graphics techniques for games, each with a with/without comparison, when to use or avoid it, and further reading. In English and Portuguese.
 - :free: [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291)
 - :moneybag: [Interactive Computer Graphics](https://www.coursera.org/learn/interactive-computer-graphics)
