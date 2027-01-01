@@ -246,6 +246,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 
 #### Modeling
 
+- :money_with_wings: [3DAI](https://3dai.in/) - Browser-based AI generator that turns a sketch, photo or text prompt into a textured 3D game asset, with retopology, auto-rigging and preset animations; exports GLB, OBJ and STL for Unity, Unreal and Godot. Free to try, downloads need a paid plan.
 - :moneybag: [3ds Max](https://www.autodesk.com/products/3ds-max/overview)
 - :money_with_wings: [Almighty](https://almighty.you/) - Browser AI 3D game asset generator (textured GLB, Draco Compact GLB, Mixamo-ready FBX with embedded textures, and STL) plus free local 3D file tools (GLB/FBX/OBJ/STL/USDZ/VRM converter, Draco compressor, and Mixamo animation merger).
 - :tada: [Blender](https://www.blender.org/) - The free software and open-source 3D grate of the world
