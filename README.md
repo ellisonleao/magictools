@@ -96,6 +96,7 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :free: [pixelfx.io](https://pixelfx.io/) - Free animated pixel art effects for games, with browser previews, recoloring, and transparent PNG sprite sheet and animation JSON downloads; MIT-licensed library assets.
 - :free: [Pixelicious](https://www.pixelicious.xyz/) - Image-to-Pixel Art converter.
 - :money_with_wings: [PlainTextures](https://www.plaintextures.com/) - Free high resolution textures, brushes and photos
+- :money_with_wings: [Pocket Café](https://rallyparlour.itch.io/pocket-cafe) - Six free pixel art food and drink icons as PNGs and sprite sheets at 32, 64 and 128 px. AI-assisted artwork, with an optional paid 32-icon pack.
 - :free: [Poly Pizza](https://poly.pizza) - 6000+ free low poly models
 - :free: [Quaternius](https://quaternius.com/) - Thousands of free CC0 low-poly 3D models and animated characters.
 - :free: [Reiner's Tilesets](https://www.reinerstilesets.de/) - A blog with free 2D and 3D graphics.
@@ -483,6 +484,7 @@ _Audio editors, sounds collections and more._
 ### Collections
 
 - :free: [8-Bit Arcade SFX Free Lite](https://yetiancai.itch.io/8-bit-arcade-sfx-free-lite-24-sounds) - 24 free 8-bit sound effects (UI, coins, jumps, lasers, jingles) synthesized by code; free for commercial use, no attribution required.
+- :money_with_wings: [Arcade Audio](https://rallyparlour.itch.io/arcade-audio) - Four free game menu WAVs (focus, confirm, back and error) made with AI-assisted synthesis code, with an optional paid 18-sound pack.
 - :free: [BudgetPixel Sound Effects](https://budgetpixel.com/sfx) - 2,600+ AI-generated sound effects (UI clicks, impacts, whooshes) and 700+ [music tracks](https://budgetpixel.com/background-music), WAV/MP3, CC BY 4.0.
 - :free: [Circuit UI SFX Free Sample](https://secondwindmc.github.io/circuit-ui-sfx.html) - 12 CC0 procedural retro game sound effects in WAV, plus a free browser-based retro sound generator.
 - :free: [Crisp UI Free](https://anipixels.itch.io/crisp-ui-free) - 20 game UI sound effects (clicks, toggles, menu open/close, confirm, error, coin, level up and more) in WAV/OGG; royalty-free for commercial use, no credit required. Synthesized by code written with an AI assistant, no samples or AI audio models.
