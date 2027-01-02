@@ -241,9 +241,9 @@ _Great graphics placeholders and tools to turn that squared game into a picasso 
 - :tada: [SVGcode](https://svgco.de/) - SVGcode is a Progressive Web App that lets you convert raster images like JPG, PNG, GIF, WebP, AVIF, etc. to vector graphics in SVG format.
 - :free: [Tilemancer](https://led.itch.io/tilemancer) - A quick procedural tile creator designed for pixel-art games.
 - :free: [Timanthes](https://csdb.dk/release/?id=75871) - A pixel art editor for the Commodore 64 computer running on Windows
+- :free: [TurnImageInto](https://turnimageinto.com/pixel-art) - Free browser-based pixel art converter (8-bit/16-bit/Game Boy palettes), transparent PNG maker, silhouette, photo grid, and color changer built on HTML5 Canvas. No account required; files stay on your device.
 - :money_with_wings: [Vector Magic](https://vectormagic.com/) - Free Raster to Vector Graphics Converter
 - :tada: [VTracer](https://www.visioncortex.org/vtracer/) - Raster to Vector Graphics Converter built on top of visioncortex
-
 #### Modeling
 
 - :moneybag: [3ds Max](https://www.autodesk.com/products/3ds-max/overview)
